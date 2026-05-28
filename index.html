@@ -1,0 +1,99 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1 class="title">My Image Gallery</h1>
+
+    <!-- CATEGORY BUTTONS -->
+
+    <div class="buttons">
+
+        <button class="btn active" onclick="filterImages('all')">All</button>
+
+        <button class="btn" onclick="filterImages('nature')">Nature</button>
+
+        <button class="btn" onclick="filterImages('cars')">Cars</button>
+
+        <button class="btn" onclick="filterImages('animals')">Animals</button>
+
+    </div>
+
+
+    <!-- GALLERY -->
+
+    <div class="gallery">
+
+        <!-- NATURE -->
+
+        <div class="image nature">
+            <img src="images/nature1.jpg" alt="">
+        </div>
+
+        <div class="image nature">
+            <img src="images/nature2.jpg" alt="">
+        </div>
+
+        <div class="image nature">
+            <img src="images/nature3.jpg" alt="">
+        </div>
+
+
+        <!-- CARS -->
+
+        <div class="image cars">
+            <img src="images/car1.jpg" alt="">
+        </div>
+
+        <div class="image cars">
+            <img src="images/car2.jpg" alt="">
+        </div>
+
+        <div class="image cars">
+            <img src="images/car3.jpg" alt="">
+        </div>
+
+
+        <!-- ANIMALS -->
+
+        <div class="image animals">
+            <img src="images/animal1.jpg" alt="">
+        </div>
+
+        <div class="image animals">
+            <img src="images/animal2.jpg" alt="">
+        </div>
+
+        <div class="image animals">
+            <img src="images/animal3.jpg" alt="">
+        </div>
+
+    </div>
+
+
+    <!-- LIGHTBOX -->
+
+    <div class="lightbox" id="lightbox">
+
+        <span class="close">&times;</span>
+
+        <button class="prev">&#10094;</button>
+
+        <img class="lightbox-img" id="lightbox-img">
+
+        <button class="next">&#10095;</button>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
